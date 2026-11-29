@@ -1,11 +1,11 @@
 {
-    "name": "read_recipe",
-    "short_name": "read_recipe",
+    "name": "꿀꿀쿡",
+    "short_name": "꿀꿀쿡",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "꿀꿀쿡 - 말로 넘기는 요리",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
